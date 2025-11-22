@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pedaballi Giridhar Reddy — Portfolio</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="gradient-animate" aria-hidden="true"></div>
+
+  <div class="container" id="app">
+    <header>
+      <div class="brand">
+        <div class="logo">&lt;Dev/&gt;</div>
+        <div id="headerRole"></div>
+      </div>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+
+        <a id="downloadCV" class="btn download" target="_blank">Download CV</a>
+
+        <button id="themeToggle" class="btn">🌤️</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <div class="smallcaps">Hello, I'm</div>
+        <div class="name" id="heroName"></div>
+        <div class="title" id="heroTitle"></div>
+
+        <p id="heroObjective">
+          Career objective: Highly motivated Full Stack Developer with hands-on
+          experience building scalable web applications using Java, Spring Boot,
+          and React.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn view-btn">View My Work</a>
+          <a id="downloadResume" class="btn outline-btn" target="_blank">Download Resume</a>
+        </div>
+
+        <div class="social-links">
+          <a id="lnk" class="btn social">LinkedIn</a>
+          <a id="mail" class="btn social">Email</a>
+          <a id="phone" class="btn social">Phone</a>
+        </div>
+      </div>
+
+      <div class="hero-img-wrapper">
+        <img id="profilePic" class="profile-pic" src="profile.jpg" alt="Profile photo" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="dark-panel">
+        <div class="about-grid">
+          <div>
+            <h2 class="about-title">About & Career Objective</h2>
+            <p class="about-text">
+              I’m a motivated Full Stack Developer who loves building end-to-end
+              web applications with Java, Spring Boot, and React.
+            </p>
+
+            <div class="about-cards">
+              <div class="sub-panel">
+                <h4>Education</h4>
+                <p>B.Tech (EEE) — CREC (JNTUA) — CGPA 7.21 (2024)</p>
+              </div>
+
+              <div class="sub-panel">
+                <h4>Internship</h4>
+                <p>Java Full Stack Intern — Beasent Technologies (Jun 2024)</p>
+              </div>
+            </div>
+
+            <div class="certifications">
+              <h4>Certifications</h4>
+              <div id="certs"></div>
+            </div>
+          </div>
+
+          <aside class="aside">
+            <div class="sub-panel">
+              <h4>Contact</h4>
+              <div id="contactEmail"></div>
+              <div id="contactPhone"></div>
+              <div id="contactLocation"></div>
+              <a id="linkedinProfile" target="_blank">LinkedIn Profile</a>
+            </div>
+
+            <div class="sub-panel">
+              <h4>Quick Stats</h4>
+              <div>
+                <p>Projects completed <strong>6+</strong></p>
+                <p>Internship months <strong>3+</strong></p>
+                <p>Years learning <strong>1+</strong></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h3 class="section-title">Technical Skills</h3>
+      <p class="section-subtitle">A practical toolkit for building modern applications</p>
+      <div id="skillsGrid" class="grid-3"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h3 class="section-title">Featured Projects</h3>
+      <p class="section-subtitle">Projects described in my resume and personal work</p>
+      <div id="projectsGrid" class="grid-3"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h3 class="section-title">Experience & Education</h3>
+      <div id="experienceList"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h3 class="section-title">Get In Touch</h3>
+      <p class="section-subtitle">Have an opportunity? Message me!</p>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <div class="panel">
+            <strong>Email</strong>
+            <div id="panelEmail"></div>
+          </div>
+          <div class="panel">
+            <strong>Phone</strong>
+            <div id="panelPhone"></div>
+          </div>
+          <div class="panel">
+            <strong>Resume</strong>
+            <a id="openPdf" target="_blank">Open PDF</a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="panel" onsubmit="return false;">
+          <input id="fname" placeholder="Your Name*" />
+          <input id="femail" placeholder="Your Email*" />
+          <input id="fsubject" placeholder="Subject*" />
+          <textarea id="fmessage" placeholder="Tell me about your project..."></textarea>
+
+          <div class="contact-buttons">
+            <button id="sendBtn" class="btn send-btn">Send Message</button>
+            <a id="downloadCV2" class="btn white-btn" download>Download CV</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div>
+          <div class="logo">&lt;Dev/&gt;</div>
+          <p>Building innovative solutions with modern technologies.</p>
+        </div>
+        <div>© 2025 Pedaballi Giridhar Reddy</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
